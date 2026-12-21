@@ -10,3 +10,6 @@ __pycache__/
 
 # Raw datasets
 data/raw/*
+
+#txt file
+notes.txt
