@@ -1,0 +1,12 @@
+#python files
+__pycache__/
+
+
+#jupyter notebooks
+.ipynb_checkpoints
+
+#IDE 
+.vscode/
+
+# Raw datasets
+data/raw/*
