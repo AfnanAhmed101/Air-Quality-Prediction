@@ -13,3 +13,6 @@ data/raw/*
 
 #txt file
 notes.txt
+
+#tuned model
+models/tuned/
