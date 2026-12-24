@@ -31,11 +31,11 @@ def train_model() :
 
     # These are Hyperparameter Tuned parameters taken from the notebooks/03_model_experimentation.ipynb
     params = {
-        "n_estimators": 100,
-        "min_samples_split": 5,
-        "min_samples_leaf": 1,
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 2,
         "max_features": 0.7,
-        "max_depth": 100
+        "max_depth": 50
     }
 
 
