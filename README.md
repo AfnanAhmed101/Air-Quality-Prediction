@@ -39,17 +39,21 @@ Air-Quality-Prediction/
 ├── data/
 │   ├── raw/
 │   └── processed/
+
 ├── notebooks/
 │   ├── 01_eda.ipynb
 │   ├── 02_preprocessing.ipynb
 │   └── 03_experiments.ipynb
+
 ├── src/
-│   ├── features/
 │   ├── preprocessing/
 │   └── models/
+
+
 ├── models/
 │   ├── trained/
 │   └── tuned/
+
 ├── requirements.txt
 ├── main.py
 ├── Dockerfile
