@@ -1,0 +1,9 @@
+models/
+notes.txt
+README.md
+data/raw/
+notebooks/
+.git/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/ 
