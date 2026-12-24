@@ -140,6 +140,53 @@ Run the project using the main entry point:
 python main.py
 ```
 
+## Docker
+
+This project is containerized using Docker to provide a consistent and reproducible environment. The Docker image includes the application and its required Python dependencies, allowing users to run the project without manually configuring the environment.
+
+### Docker Hub
+
+The prebuilt Docker image is available on Docker Hub:
+
+[onyxdevv/air-quality-prediction](https://hub.docker.com/r/onyxdevv/air-quality-prediction)
+
+### Pull the Image
+
+```bash
+docker pull onyxdevv/air-quality-prediction:latest
+```
+
+### Run the Container
+
+```bash
+docker run --name air-quality-container onyxdevv/air-quality-prediction:latest
+```
+
+### Build Locally
+
+Alternatively, clone the repository and build the Docker image yourself:
+
+```bash
+git clone https://github.com/AfnanAhmed101/Air-Quality-Prediction.git
+cd Air-Quality-Prediction
+docker build -t air-quality-prediction .
+```
+
+### Run Locally Built Image
+
+```bash
+docker run --name air-quality-container air-quality-prediction:latest
+```
+
+### Technologies Used
+
+- Docker
+- Python
+- Scikit-learn
+- XGBoost
+- Pandas
+- NumPy
+
 ## Results
 
 Model performance results and the final selected model will be documented here after hyperparameter tuning and evaluation are completed.
