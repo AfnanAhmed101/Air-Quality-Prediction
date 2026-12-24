@@ -14,6 +14,16 @@ The project covers:
 - Model evaluation
 - Model deployment using Docker
 
+## Trained Model
+
+The tuned Random Forest model (`tuned_forest.pkl`) is not included in this repository due to its large file size.
+
+To generate the trained model locally, run:
+
+```bash
+python -c "from src.models.train import train_model; train_model()"
+```
+
 ## Dataset
 
 This project uses the [Beijing Multi-Site Air Quality Dataset](https://www.kaggle.com/datasets/sid321axn/beijing-multisite-airquality-data-set?resource=download) from Kaggle.
